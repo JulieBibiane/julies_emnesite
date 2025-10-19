@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="layout.css" />
+    <title>Emnesite</title>
+  </head>
+  <body class="static-nav">
+    <nav id="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="index.html">
+            <img src="logo.png" alt="Logo" />
+          </a>
+        </div>
+        <div class="burger" id="burger">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+
+        <ul id="navMenu">
+          <li><a href="kalender.html">Kalender</a></li>
+          <li><a href="venues.html">Venues</a></li>
+          <li><a href="sound.html">Sound</a></li>
+          <li><a href="community.html">Community</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section>
+      <div class="heading-wrapper">
+        <h1>/Venues</h1>
+      </div>
+
+      <p>
+        København er hjemsted for en række unikke venues, der hver især sætter
+        deres eget præg på den elektroniske scene.
+      </p>
+
+      <!-- Venue cards grid -->
+      <div class="venues-grid">
+        <div class="venue-card">
+          <div class="venue-image">
+            <img src="denandenside.webp" alt="Venue 1" />
+          </div>
+          <div class="venue-info">
+            <h2>/Den Anden Side</h2>
+            <p class="venue-location">📍 Axeltorv 5, 1609 København</p>
+            <p>
+              En underjordisk klub i hjertet af København, der forener
+              elektronisk musik med fællesskab, frihed og queer-friendly energi.
+            </p>
+            <div class="venue-buttons">
+              <a href="#" class="venue-button">Se kommende events</a>
+              <a href="#" class="venue-button venue-button-secondary"
+                >Læs mere</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="venue-card">
+          <div class="venue-image">
+            <img src="hangaren.webp" alt="Venue 2" />
+          </div>
+          <div class="venue-info">
+            <h2>/Hangaren</h2>
+            <p class="venue-location">📍 Refshalevej 185, 1432 København</p>
+            <p>
+              Et råt og rummeligt festmekka på Refshaleøen, hvor elektroniske
+              rytmer danser frit under højt til loftet og åben himmel.
+            </p>
+            <div class="venue-buttons">
+              <a href="#" class="venue-button">Se kommende events</a>
+              <a href="#" class="venue-button venue-button-secondary"
+                >Læs mere</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <!-- Add more venue cards -->
+      </div>
+    </section>
+
+    <!-- Map -->
+    <section class="map-section">
+      <div class="heading-wrapper">
+        <h2>/Find dem på kortet</h2>
+      </div>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2249.4!2d12.5683!3d55.6761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTXCsDQwJzM0LjAiTiAxMsKwMzQnMDYuMCJF!5e0!3m2!1sen!2sdk!4v1234567890"
+          width="100"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-section">
+          <h3>Københavns Electronic Pulse</h3>
+          <p>Din guide til den bedste elektroniske musik i København.</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="kalender.html">Kalender</a></li>
+            <li><a href="venues.html">Venues</a></li>
+            <li><a href="sound.html">Sound</a></li>
+            <li><a href="community.html">Community</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Københavns Electronic Pulse.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

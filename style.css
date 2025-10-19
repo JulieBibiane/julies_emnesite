@@ -1,0 +1,1079 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Antonio:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+/* Font styling */
+
+h1 {
+  font-family: "Antonio", sans-serif;
+  font-weight: 300; /* Light weight */
+}
+
+/* Except the h1 on index page (inside hero section) */
+.hero h1 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+}
+
+h2,
+h3 {
+  font-family: "Antonio", sans-serif;
+}
+
+/* All paragraphs get Inter font */
+p {
+  font-family: "Inter", sans-serif;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+.highlight {
+  color: #ae95b7;
+}
+
+.logo {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+nav.scrolled .logo {
+  opacity: 1;
+}
+
+.logo a {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  transition: font-size 0.3s ease;
+}
+
+.logo img {
+  height: 35px;
+  width: auto;
+  transition: height 0.3s ease;
+}
+
+nav.scrolled .logo a {
+  font-size: 1.5rem;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  margin: 0;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* White line under each h1 and h2 */
+.heading-wrapper {
+  border-bottom: 2px solid white;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+
+.heading-wrapper h1,
+.heading-wrapper h2 {
+  margin-bottom: 0;
+}
+
+/* Hero section with background image */
+.hero {
+  height: 100vh;
+  background-image: url("baggrund.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Overlay that fades in as you scroll */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+  font-size: 1.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2.5rem;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  font-size: 0.7rem;
+  font-weight: 500;
+  border: 2px solid white;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.hero-button:hover {
+  color: #e193d0;
+  border-color: #e193d0;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.5rem 3rem;
+  z-index: 1000;
+  transition: background-color 0.3s ease, padding 0.3s ease;
+}
+
+/* Scrolled state */
+nav.scrolled {
+  background-color: #e193d0;
+  padding: 1rem 3rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #000000;
+}
+
+/* Always-visible nav for other pages */
+.static-nav nav {
+  background-color: #e193d0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.static-nav .logo {
+  opacity: 1;
+}
+
+.static-nav .logo a {
+  font-size: 1.5rem;
+}
+
+/* Content section with black background */
+.content {
+  background-color: black;
+  min-height: 100vh;
+  padding: 4rem 2rem;
+}
+
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+.content p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #ddd;
+}
+
+.content-section {
+  margin-bottom: 4rem;
+}
+
+footer {
+  background-color: #e193d0;
+  color: white;
+  padding: 3rem 2rem 1rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+  margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #fdfdfd;
+}
+
+.footer-section h4 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #fdfdfd;
+}
+
+.footer-section p {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-section ul li a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+  color: #fdfdfd;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.social-links a {
+  color: #ddd;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #fdfdfd;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.footer-bottom p {
+  color: #999;
+  font-size: 0.9rem;
+}
+/* Space between menu and footer */
+section {
+  min-height: auto;
+  padding: 6rem 2rem 2rem;
+  background-color: black;
+  color: white;
+}
+
+section h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+section p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 1200px;
+  margin: 0 0 1.5rem 0;
+  color: #ddd;
+}
+
+.billede3 {
+  width: 35%;
+  height: auto;
+}
+
+.billede4 {
+  width: 35%;
+  height: auto;
+}
+
+/* Venues page styling */
+.venue-card {
+  background-color: #1a1a1a;
+  border-radius: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+.venue-card:hover {
+  transform: translateY(-5px);
+}
+
+.venue-info h2 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: #ae95b7;
+}
+
+.venue-location {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 1rem;
+}
+
+.venue-info > p {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.venue-button {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background-color: #e193d0;
+  color: white;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+  flex: 1;
+  text-align: center;
+  min-width: 150px;
+}
+
+.venue-button:hover {
+  background-color: white;
+  color: #e193d0;
+}
+
+.venue-button-secondary {
+  background-color: transparent;
+  border-color: #e193d0;
+}
+
+.venue-button-secondary:hover {
+  background-color: #e193d0;
+  color: white;
+}
+
+/* Map section */
+.map-section {
+  background-color: #ae95b7;
+  padding: 3rem 2rem;
+  margin: 0;
+  width: 100%;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .venue-button {
+    width: 100%;
+  }
+
+  .map-section {
+    padding: 2rem 1rem;
+  }
+}
+
+/* Different background for Sound page*/
+.different-bg {
+  background-color: #ae95b7;
+  padding: 4rem 2rem;
+  min-height: 50vh;
+  width: 100%;
+  margin: 0;
+}
+
+.different-bg h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+.different-bg p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 1200px;
+  margin: 0 0 1.5rem 0;
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.billede7 {
+  width: 100%;
+}
+
+/* Different grid layout for pink section */
+.different-bg .grid_2-1 {
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+/* Make images in pink section smaller */
+.different-bg .billede3,
+.different-bg .billede4 {
+  width: 100%;
+  max-width: 80%;
+}
+
+/* Sound bottons*/
+.sound-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 2rem;
+  background-color: #e193d0;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+  width: auto;
+}
+
+.sound-button:hover {
+  background-color: white;
+  color: #e193d0;
+  border-color: #e193d0;
+}
+
+.different-bg .sound-button {
+  background-color: black;
+  color: white;
+  border-color: white;
+}
+
+.different-bg .sound-button:hover {
+  background-color: #000000;
+  color: #e193d0;
+  border-color: #e193d0;
+}
+
+.different-bg .grid_2-1 {
+  background-color: transparent;
+}
+
+section h2,
+.different-bg h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #ffffff;
+}
+
+/* Kalender bottons*/
+.timeline-button {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1rem 2.5rem;
+  background-color: #e193d0;
+  color: white;
+  text-decoration: none;
+  font-size: 0.7rem;
+  font-weight: 500;
+  border: 2px solid white;
+  transition: color 0.3s ease, border-color 0.3s ease;
+  text-align: center;
+}
+.timeline-button:hover {
+  color: #e193d0;
+  border-color: #e193d0;
+  background-color: #ffffff;
+}
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 2rem;
+}
+
+.different-bg2 {
+  background-color: #ae95b7;
+  width: 100%;
+  margin: 0;
+  padding: 2rem 2rem;
+  min-height: auto;
+}
+
+/* Kalender page styles */
+
+/* Pink month navigation section */
+.calendar-month-section {
+  background-color: #ae95b7;
+  padding: 2rem;
+  width: 100%;
+  margin: 0;
+}
+
+.month-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.month-navigation h2 {
+  font-size: 2rem;
+  color: white;
+  margin: 0;
+}
+
+.month-arrow {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease;
+}
+
+.month-arrow:hover {
+  color: #000;
+}
+
+/* Black events grid section */
+.events-grid-section {
+  background-color: black;
+  padding: 3rem 2rem;
+  min-height: 50vh;
+}
+
+.events-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+/* Event card styling */
+.event-card {
+  background-color: #ae95b7;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.event-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.event-details {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.event-date {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: white;
+  margin: 0;
+}
+
+.event-time {
+  font-size: 0.9rem;
+  color: white;
+  margin: 0;
+}
+
+.event-description {
+  font-size: 0.9rem;
+  color: white;
+  line-height: 1.5;
+  margin: 0.5rem 0;
+}
+
+.event-button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.5rem;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 2px solid white;
+  text-align: center;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.event-button:hover {
+  background-color: black;
+  color: #e193d0;
+  border-color: #e193d0;
+}
+/* BILLEDER SKAL SKIFTES TIL WEBPB TING*/
+
+/* Community page styling */
+
+/* Featured Interview Styling */
+.featured-interview {
+  background-color: #1a1a1a;
+  padding: 2rem;
+  border-radius: 0.5rem;
+}
+
+.interview-role {
+  font-size: 1rem;
+  color: #ae95b7;
+  font-style: italic;
+  margin-top: 0.5rem;
+}
+
+.interview-question h3 {
+  font-size: 1.3rem;
+  color: #e193d0;
+  margin-bottom: 0.5rem;
+}
+
+.interview-question p {
+  line-height: 1.7;
+  color: #ddd;
+}
+
+.interview-button {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background-color: #e193d0;
+  color: white;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+  width: fit-content;
+}
+
+.interview-button:hover {
+  background-color: white;
+  color: #e193d0;
+}
+
+/* Photo Gallery Styling */
+.community-gallery-section {
+  background-color: #ae95b7;
+  padding: 3rem 2rem;
+  margin: 0;
+  width: 100%;
+}
+
+.community-gallery-section .heading-wrapper {
+  border-bottom-color: white;
+}
+
+.community-gallery-section p {
+  color: white;
+  max-width: 1400px;
+  margin: 0 auto 2rem;
+}
+
+.gallery-caption p {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem 0;
+  color: white;
+}
+
+.gallery-caption span {
+  font-size: 0.75rem;
+  color: #ddd;
+}
+
+/* Scene Stories Styling */
+.scene-stories-section {
+  background-color: black;
+  padding: 3rem 2rem;
+}
+
+.scene-stories-section p {
+  max-width: 1400px;
+  margin: 0 auto 2rem;
+}
+
+.story-card {
+  background-color: #1a1a1a;
+  border-left: 4px solid #e193d0;
+  transition: transform 0.3s ease;
+}
+
+.story-card:hover {
+  transform: translateX(5px);
+}
+
+.story-header h3 {
+  font-size: 1.4rem;
+  color: #ae95b7;
+  margin-bottom: 0.5rem;
+}
+
+.story-author {
+  font-size: 0.9rem;
+  color: #aaa;
+  font-style: italic;
+  margin: 0;
+}
+
+.story-text {
+  line-height: 1.7;
+  color: #ddd;
+  margin: 0;
+}
+
+/* Submit Story thingy */
+.submit-story-section {
+  background-color: #e193d0;
+  padding: 4rem 2rem;
+  text-align: center;
+  margin: 0;
+  width: 100%;
+}
+
+.submit-story-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.submit-story-section p {
+  font-size: 1.2rem;
+  color: white;
+  margin: 0 auto 2rem;
+  max-width: 600px;
+}
+
+.submit-button {
+  display: inline-block;
+  padding: 1rem 3rem;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 600;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: white;
+  color: #e193d0;
+  border-color: white;
+}
+
+/* Mobile styling for Community */
+@media (max-width: 768px) {
+  .featured-interview {
+    padding: 1.5rem;
+  }
+
+  .interview-question h3 {
+    font-size: 1.1rem;
+  }
+
+  .community-gallery-section {
+    padding: 2rem 1rem;
+  }
+
+  .scene-stories-section {
+    padding: 2rem 1rem;
+  }
+
+  .story-card {
+    padding: 1.5rem;
+  }
+
+  .submit-story-section {
+    padding: 3rem 1rem;
+  }
+
+  .submit-story-section h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Mobile style for index page*/
+
+/* Hide burger by default on desktop */
+.burger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .nav-container {
+    justify-content: space-between;
+  }
+
+  .burger {
+    display: block;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  .burger div {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px;
+    transition: 0.3s;
+  }
+
+  nav ul {
+    position: fixed;
+    left: -100%;
+    top: 80px;
+    flex-direction: column;
+    background-color: #e193d0;
+    width: 100%;
+    text-align: center;
+    transition: 0.3s;
+    gap: 0;
+    padding: 2rem 0;
+    transform: none;
+  }
+
+  nav ul.active {
+    left: 0;
+  }
+
+  nav ul li {
+    margin: 1.5rem 0;
+  }
+
+  .logo {
+    opacity: 1 !important;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.2rem;
+    padding: 0 1rem;
+  }
+
+  .content {
+    padding: 2rem 1rem;
+  }
+
+  .content h2 {
+    font-size: 2rem;
+  }
+
+  /* Hide hero background image on mobile - only black */
+  .hero {
+    background-image: none;
+    background-color: black;
+    height: auto;
+    padding: 8rem 1rem 3rem;
+  }
+
+  .hero-overlay {
+    display: none;
+  }
+
+  /* Footer */
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* Mobile styles for Sound page */
+@media (max-width: 768px) {
+  .static-nav section {
+    padding: 6rem 1rem 2rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .different-bg h2 {
+    font-size: 1.5rem;
+  }
+
+  .grid_2-1 {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 0;
+    margin: 1rem 0;
+  }
+
+  .grid_2-1 > div:has(p) {
+    order: 1;
+  }
+
+  .grid_2-1 > div:has(img) {
+    order: 2;
+    margin-top: 1rem;
+  }
+
+  .billede3,
+  .billede4 {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .sound-button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  .different-bg .grid_2-1 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile styles for Kalender page */
+@media (max-width: 768px) {
+  .billede7 {
+    width: 100%;
+    margin: 1rem 0;
+  }
+
+  .button-container {
+    flex-direction: column;
+    gap: 1rem;
+    margin: 2rem auto;
+    max-width: 300px;
+  }
+
+  .timeline-button {
+    width: 100%;
+  }
+
+  .calendar-month-section {
+    padding: 1.5rem 1rem;
+  }
+
+  .month-navigation {
+    gap: 2rem;
+  }
+
+  .month-navigation h2 {
+    font-size: 1.5rem;
+  }
+
+  .month-arrow {
+    font-size: 1.5rem;
+    padding: 0.5rem;
+  }
+
+  .events-grid-section {
+    padding: 2rem 1rem;
+  }
+
+  .events-container {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .event-card {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .event-image {
+    height: 250px;
+  }
+
+  .event-details {
+    padding: 1rem;
+  }
+
+  .event-date {
+    font-size: 1rem;
+  }
+
+  .event-time {
+    font-size: 0.85rem;
+  }
+
+  .event-description {
+    font-size: 0.85rem;
+  }
+
+  .event-button {
+    width: 100%;
+    text-align: center;
+  }
+}
